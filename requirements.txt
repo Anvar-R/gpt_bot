@@ -1,0 +1,7 @@
+python-telegram-bot==20.0
+opencv-contrib-python
+pillow
+numpy
+matplotlib
+psycopg2-binary
+apscheduler
